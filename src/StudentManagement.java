@@ -10,7 +10,7 @@ class Student implements Cloneable {
     // Constructor
     public Student(String name, int age, String major) throws StudentUnderAgeException, StudentInvalidNameException {
         if (!name.matches("^[a-zA-Z' -]+$")) {
-            throw new StudentInvalidNameException("Student name has to have valid characters");
+            throw new StudentInvalidNameException("Student's name must have valid characters");
         }
         this.name = name;
         // Check if the provided age is less than 18
